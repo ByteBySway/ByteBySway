@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=190&section=header&text=Swayangjeet%20(ByteBySway)&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%7C%20AI%20%26%20ML%20%7C%20Real-Time%20Telemetry%20Systems&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+<img src="assets/banner.jpg" alt="Swayangjeet (@ByteBySway) Banner" width="100%" />
 
 <!-- Live Status & Profile Badges -->
 <p>
