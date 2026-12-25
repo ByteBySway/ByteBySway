@@ -39,14 +39,6 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
 
 ---
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=ByteBySway&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Profile Trophies" />
-</div>
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -74,40 +66,6 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech | Live |
-| :--- | :--- | :--- | :--- |
-| **[AstroTransit OS](https://github.com/ByteBySway/astrotransit-os)** | Astrophysics platform for exoplanet transit vetting with NASA Exoplanet Archive TAP API, Mandel–Agol modeling & 3D Keplerian orbits | TypeScript, React, Three.js, Vite | [Demo](https://astrotransit-os-seven.vercel.app) |
-| **[Margi](https://github.com/ByteBySway/Margi)** | Offline-first Golden Hour emergency response & Naari Shakti safety app for Indian highways *(IIT Madras Road Safety Hackathon 2026)* | TypeScript, React Native, Expo | [Demo](https://roadsafetyhackathon-six.vercel.app) |
-| **[Hackathon Hunters](https://github.com/ByteBySway/hackathon-hunters)** | Automated global hackathon discovery radar indexing Devpost, Unstop & Devfolio hourly via GitHub Actions with PDF exports | JavaScript, GitHub Actions, jsPDF | [Demo](https://hackathon-hunters.vercel.app) |
-| **[BharatAI](https://github.com/ByteBySway/bharat-ai)** | Full-stack rural India empowerment super platform (KisanAI, SkillBridge, HealthGuide, RozgarAI, DukaanAI, ShaktiAI, SamajAI) | Full-Stack, PWA, Node.js | [Demo](https://bharat-ai-app.vercel.app) |
-| **[EV-Battery-Shield](https://github.com/ByteBySway/EV-Battery-Shield)** | Real-time thermal telemetry & thermal runaway mitigation dashboard for electric vehicles | React, JavaScript, Tailwind | [Demo](https://ev-battery-shield.vercel.app) |
-| **[ResolvAI](https://github.com/ByteBySway/resolvai)** | Enterprise AI customer support & SLA automation platform with ticket classification & Copilot bot | Next.js 14, Python ML, MongoDB | [Demo](https://resolvai-platform.vercel.app) |
-| **[InsightPulse BI](https://github.com/ByteBySway/insightpulse-bi)** | Enterprise data analytics & BI dashboard with SQL query studio, KPI tracking & AI analyst copilot | Next.js 14, React, Chart.js | [Demo](https://insightpulse-bi.vercel.app) |
-| **[Bogieflow](https://github.com/ByteBySway/Bogieflow)** | Climate-aware railway track-bed risk evaluation & agent-based telemetry fusion | JavaScript, Python, Vite | [Demo](https://bogieflow.vercel.app) |
-| **[Weeds-to-Wealth](https://github.com/ByteBySway/Weeds-to-Wealth)** | Circular agro-ecology biorefinery platform transforming invasive *Parthenium* into organic bio-fertilizer | TypeScript, React, D3.js, Recharts | [Demo](https://weedstowealth.vercel.app) |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ByteBySway&theme=tokyonight" alt="Profile Details" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ByteBySway&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ByteBySway&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=ByteBySway&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ByteBySway&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" />
-</div>
-
----
-
 ### 🐍 Contribution Snake
 
 <div align="center">
@@ -117,14 +75,6 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ByteBySway/ByteBySway/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
-
----
-
-### 🏅 Achievements Overview
-
-- 🦈 **Pull Shark (x3 Silver Tier)** — **147 merged pull requests** across GitHub
-- ⚡ **Quickdraw** — Fast issue/PR close turnaround (< 5 minutes)
-- 🤠 **YOLO** — Shipped & merged PRs directly without waiting on review
 
 ---
 
