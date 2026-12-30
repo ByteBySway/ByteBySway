@@ -45,7 +45,7 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-light.svg" />
-    <img alt="Tech Stack — TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind, Vite, Three.js, Node.js, Express, MongoDB, Supabase, PostgreSQL, Vercel, GitHub Actions, Git, GitHub, VS Code" src="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-dark.svg" width="100%" />
+    <img alt="Tech Stack" src="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-dark.svg" width="320" />
   </picture>
 </div>
 
