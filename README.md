@@ -42,31 +42,11 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
 ### 🛠️ Tech Stack
 
 <div align="center">
-
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark&perline=5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=light&perline=5" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark&perline=5" alt="Languages: TypeScript, JavaScript, Python, HTML5, CSS3" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-light.svg" />
+    <img alt="Tech Stack — TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind, Vite, Three.js, Node.js, Express, MongoDB, Supabase, PostgreSQL, Vercel, GitHub Actions, Git, GitHub, VS Code" src="https://raw.githubusercontent.com/ByteBySway/ByteBySway/main/assets/tech-stack-dark.svg" width="100%" />
   </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&theme=dark&perline=5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&theme=light&perline=5" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&theme=dark&perline=5" alt="Frontend & 3D: React, Next.js, Tailwind CSS, Vite, Three.js" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase,postgres&theme=dark&perline=5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase,postgres&theme=light&perline=5" />
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase,postgres&theme=dark&perline=5" alt="Backend & Data: Node.js, Express, MongoDB, Supabase, PostgreSQL" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel,githubactions,git,github,vscode&theme=dark&perline=5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vercel,githubactions,git,github,vscode&theme=light&perline=5" />
-    <img src="https://skillicons.dev/icons?i=vercel,githubactions,git,github,vscode&theme=dark&perline=5" alt="DevOps & Tools: Vercel, GitHub Actions, Git, GitHub, VS Code" />
-  </picture>
-
 </div>
 
 ---
