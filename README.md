@@ -79,5 +79,5 @@ Hi, I'm **Swayangjeet** (`@ByteBySway`) — a builder focused on **AI-powered pl
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090b10,50:0f172a,100:0284c7&height=90&section=footer" width="100%" alt="Footer Wave" />
 </div>
